@@ -10,7 +10,7 @@ George's role in the project is as follows:
 * Application of selected data modelling algorithm.
 * Development of serialisation protocols.
 * Collection of training data.
-* Analysis of processed training data accuracy.
+* Validation of processed training data.
 
 These roles have been selected due to George's work in previous practical's on understanding the used machine learning algorithms. Also, in previous practical's, George was responsible for serialisation and can now use his familiarity to aid the development process of the project. 
 
