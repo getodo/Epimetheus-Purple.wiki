@@ -4,4 +4,5 @@ Activity classification has numerous application that are currently being explor
 * Standing
 * Walking
 * Running  
+
 Results and analytics will be displayed on a web dashboard.
