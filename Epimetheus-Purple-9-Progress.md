@@ -1,2 +1,3 @@
 * 14/05/2021 - Development of LIS3DH accelerometer drivers.  
 * 16/05/2021 - Selection of appropriate machine learning algorithms.  
+* 19/05/2021 - Completion of initial wiki.
