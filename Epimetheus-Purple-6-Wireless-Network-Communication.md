@@ -4,3 +4,6 @@ Wireless Network Communication will occur Bluetooth Low Energy (BLE) broadcastin
 | 1                  | 2             | 3         | 4             | 5             | 6         | 7            |
 | ------------------ |:-------------:| ---------:| ------------- |:-------------:| ---------:| ------------:|
 | Thingy:52 Node ID  | X_accel_L     | X_Accel_H | Y_Accel_L     | Y_Accel_H     | Z_Accel_L | Z_Accel_High |
+
+## Message Protocol Diagram
+![](https://i.imgur.com/rSUpYSc.png)
