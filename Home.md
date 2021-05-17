@@ -6,7 +6,12 @@ During the project, it is George Todorovic's role to select and implement an app
 ### Aiden Kearney - 45296662  
 
 ## Epimetheus-Purple-2 Project Overview  
-Team Epimetheus-Purple, aims to design a physical activity classifier using the Nordic Thingy:52. Due to its portability and onboard sensors, the Thingy:52  
+Activity classification has numerous application that are currently being explored in many sectors. For example, the classifications of manual work can allow employers to make more informed decisions with regards to resource management, scheduling or worker performance. Within the medical field, classification of the daily activities of senior citizens is being explored, with the aim to improve the health and well being of seniors. Team Epimetheus-Purple, aims to design a physical activity classifier using the Nordic Thingy:52. With the use of select machine learning algorithm, this project aims to successfully classify the follow activities:
+* Sitting
+* Standing
+* Walking
+* Running
+Results and analytics will be displayed on a web dashboard.
 ## Epimetheus-Purple-3 Key Performance Indicators  
 The following indicators have been selected to determine the incremental success of the project over its life:  
 * Development of sensor drivers for the MPU9250, producing reasonable sensor output data.
@@ -22,7 +27,7 @@ The following indicators have been selected to determine the incremental success
 
 ## Epimetheus-Purple-6 Wireless Network Communication  
 
-## Epimetheus-Purple-7 Wireless Network Communication Algorithms Selected
+## Epimetheus-Purple-7 Algorithms Selected
 ### Epimetheus-Purple-7.1 KNN classification   
 ### Epimetheus-Purple-7.1 Voting classification  
 
