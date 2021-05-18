@@ -5,4 +5,4 @@ Activity classification has numerous application that are currently being explor
 * Walking
 * Running  
 
-Results and analytics will be displayed on a web dashboard.
+Results and analytics will be displayed on a web dashboard using tagoio.
