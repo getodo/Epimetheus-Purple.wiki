@@ -1,6 +1,6 @@
 The following indicators have been selected to determine the success of the project over its life:  
 * Development of modular sensor drivers for the LIS3DH. Sensors must produce reasonable and reliable output data.  
-* Collection of training data to be used for activity classification. Data should be collected for the following activities:  
+* Collection of training data to be used for activity classification. Data will be collected for the following activities:  
   * Sitting  
   * Standing  
   * Walking  
