@@ -1,8 +1,7 @@
-| Progress| Date |
+| Data| Progress|
 | ----------- | ----------- |
-| Header      | Title       |
-| Paragraph   | Text        |
-* 12/05/2021 - Completion of prior existing research on activity classifiers. 
-* 14/05/2021 - Development of LIS3DH accelerometer drivers.  
-* 16/05/2021 - Selection of appropriate machine learning algorithms (awaiting approval).  
-* 19/05/2021 - Completion of initial wiki.
+| 12/05/2021 | Completion of prior existing research on activity classifiers. |
+| 14/05/2021 | Development of LIS3DH accelerometer drivers. |
+| 14/05/2021 | Thingy:52 to nRF52840 dongle Bluetooth communication established. |
+| 14/05/2021 | Serialisation protocol developed. |
+| 16/05/2021 | Selection of appropriate machine learning algorithms (awaiting approval). |
