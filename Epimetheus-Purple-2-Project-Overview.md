@@ -5,4 +5,4 @@ Activity classification has numerous application that are currently being explor
 * Walking
 * Running  
 
-To correctly classify these activities, team members will participate in these physical activities to collect the required data. Data will be collected on the from the nRF52840 base, after being collected from the by the Thingy:52 and sent over Bluetooth advertising during the performed activity. The raw data will then be processed by a selected machine learning algorithm with results displayed on a web dashboard.
+To correctly classify these activities, team members will participate in these physical activities to collect the required data. Data will be collected on the from the nRF52840 base, after being collected from the Thingy:52 and sent over Bluetooth advertising during the performed activity. The raw data will then be processed by a selected machine learning algorithm with results displayed on a web dashboard.
