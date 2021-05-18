@@ -25,4 +25,4 @@ Aiden's role in the project is as follows:
 
 These roles have been selected due to Aiden's prior experience with the Thingy:52 in previous practical's. His familiarity with both, the device and already existing drivers will be utilised, hastening the development process. Aiden also has experience in web dashboard development from the previous practical's. Both George and Aiden will be responsible for the collection of train data, as this role will require both team members. Finalisation of project results and required criteria will be the role of both members.
 
-![](https://imgur.com/a/8g3qT9E)
+![](https://i.imgur.com/j2HJ7Fn.jpg)
