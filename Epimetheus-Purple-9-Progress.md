@@ -5,3 +5,6 @@
 | 14/05/2021 | Thingy:52 to nRF52840 dongle Bluetooth communication established. |
 | 14/05/2021 | Serialisation protocol developed. |
 | 16/05/2021 | Selection of appropriate machine learning algorithms (awaiting approval). |
+| 23/05/2021 | Collected training data: Walking, Running, Standing, Sitting. |
+| 23/05/2021 | Adding additional Thingy:52 to project for increased accuracy (innovation). |
+
